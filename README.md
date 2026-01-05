@@ -1,33 +1,5 @@
 # AI Voice Demo – Proof of Concept
 
-SIP to WebSocket Streaming Audio Gateway con AI Agent
-
-## 📋 Objetivo del Demo
-
-Demostrar que una llamada telefónica real (SIP) puede ser contestada por un AI Agent que escucha, entiende y responde en tiempo real usando un gateway SIP → WebSocket (WSS).
-
-## 🎯 Alcance del PoC
-
-### ✅ Incluido
-- Llamada telefónica entrante desde un softphone
-- Conexión SIP al gateway
-- Streaming de audio en tiempo real sobre WebSocket
-- AI Agent con:
-  - Speech-to-Text (STT)
-  - Lógica conversacional básica
-  - Text-to-Speech (TTS)
-- Respuestas de voz naturales durante la llamada
-- Flujo end-to-end funcional (en vivo)
-
-### ❌ Fuera de Alcance (Fases Futuras)
-- Transferencias a agentes humanos
-- Manejo avanzado de DTMF
-- Integración con CRM/bases de datos
-- Detección de fraude
-- SIPREC / grabación de llamadas
-- Llamadas salientes
-- Alta disponibilidad o escalado
-
 ## 🚀 Setup del Proyecto
 
 ### Prerrequisitos
@@ -40,7 +12,7 @@ Demostrar que una llamada telefónica real (SIP) puede ser contestada por un AI 
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone <URL_DEL_REPO>
+git clone https://github.com/TommyMata/ai-voice-poc.git
 cd ai-voice-poc
 ```
 
@@ -207,3 +179,4 @@ Para problemas de instalación o configuración, contactar al equipo.
 ## 📄 Licencia
 
 [Definir según el proyecto]
+
